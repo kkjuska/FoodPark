@@ -2,6 +2,7 @@ import { useContext } from 'react'
 import Navbar from '../components/Navbar'
 import { GlobalContext } from '../contexts/GlobalContext'
 import { useNavigate } from 'react-router-dom'
+import "./paginas.css"
 
 
 function Home() {
@@ -14,7 +15,8 @@ function Home() {
   return (
     <div className='container-home'>
         <Navbar />
-        <h1>Home/demo</h1>
+        <img src="./food-park.png" alt="" className='img-park'/>
+        <h1>Food Park</h1>
         <p>Usuário: {usuario}</p>
         <button onClick={testarNavigate}>Testar navigate</button>
     </div>
