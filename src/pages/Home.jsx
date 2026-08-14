@@ -1,4 +1,4 @@
-import { useContext } from 'react'
+import { useContext, useState } from 'react'
 import Navbar from '../components/Navbar'
 import { GlobalContext } from '../contexts/GlobalContext'
 import { useNavigate } from 'react-router-dom'
@@ -7,18 +7,19 @@ import "./paginas.css"
 
 function Home() {
     const{ usuario } = useContext(GlobalContext)
-    const navigate = useNavigate()
-
-    function testarNavigate(){
-        navigate('/pagina3')
-    }
+    let pontos = 1234
+    const{ carrinho, setCarrinho} = useState([{
+          nome: 'nescau batizado com açucar',
+          quantidade: 1,
+          preco: 10
+    }])
   return (
     <div className='container-home'>
         <Navbar />
-        <img src="./food-park.png" alt="" className='img-park'/>
         <h1>Food Park</h1>
-        <p>Usuário: {usuario}</p>
-        <button onClick={testarNavigate}>Testar navigate</button>
+        <img src="./food-park.png" alt="" className='img-park'/>
+        {/* <p>Usuário: {usuario}</p>
+        <button onClick={testarNavigate}>Testar navigate</button> */}
     </div>
   )
 }

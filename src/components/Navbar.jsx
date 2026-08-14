@@ -5,8 +5,8 @@ function Navbar() {
     <nav className="navbar">
         <Link to="/">Home</Link>
         <Link to="/tabata">Tabata</Link>
-        <Link to="/pagina2">Página II</Link>
-        <Link to="/pagina3">Página três</Link>
+        <Link to="/taberna">Taberna</Link>
+        <Link to="/cereal">Cereal</Link>
     </nav>
   )
 }

@@ -1,14 +1,14 @@
 import { createBrowserRouter } from "react-router-dom"; 
 import Home from "../pages/Home";
 import Tabata from "../pages/Tabata";
-import Pagina2 from "../pages/Pagina2";
-import Pagina3 from "../pages/Pagina3";
+import Taberna from "../pages/taberna";
+import Cereal from "../pages/ceralkiller";
 
 const router = createBrowserRouter([
     {path: "/", element: <Home />},
     {path: "/tabata", element: <Tabata />},
-    {path: "/pagina2", element: <Pagina2 />},
-    {path: "/pagina3", element: <Pagina3 />},
+    {path: "/taberna", element: <Taberna />},
+    {path: "/cereal", element: <Cereal />},
 ])
 
 export default router;

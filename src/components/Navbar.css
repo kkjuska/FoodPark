@@ -6,8 +6,19 @@
     min-width: 100vw;
 
     height: 70px;
-    background-color: #eee;
+    background-color: saddlebrown;
 }
 a{
     text-decoration: none;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+}
+
+a:hover{
+    color: bisque;
+}
+
+a:active{
+    scale: 0.90;
 }
