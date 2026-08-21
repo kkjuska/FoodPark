@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    overflow-x: hidden;
 }
 
 .img-park{
@@ -75,7 +76,7 @@ li {
     flex-direction: column;
     align-items: center;
     width: 100vw;
-    height: 100vh;
+    min-height: 100vh;
     gap: 2rem;
     background-color: darksalmon;
     color: white;

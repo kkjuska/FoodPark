@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cont-cardproduto{
+    display: flex;
+    justify-content: space-between;
+    background-color: burlywood;
+    padding: 1rem;
+    width: 40vw;
+    border-radius: 1rem;
+    margin: 1rem;
+}
+
+.cont-cardproduto p {
+    position: absolute;
+    padding-left: 20rem;
+}
+
+.cont-cardproduto button{
+    width: 2vw;
+    height: 4vh;
+    background-color: brown;
+    border: none;
+    border-radius: 8px;
+}
+
+.cont-cardproduto button:active{
+    scale: 0.95;
+}
