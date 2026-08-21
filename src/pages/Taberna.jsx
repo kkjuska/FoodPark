@@ -1,6 +1,9 @@
+import { useContext } from "react";
+import { GlobalContext } from "../contexts/GlobalContext";
 import Navbar from "../components/Navbar";
 
 function Taberna() {
+    const{ carrinho, setCarrinho, cardapioTaberna } = useContext(GlobalContext)
     return (
     <div className="cont-taberna">
         <Navbar />
